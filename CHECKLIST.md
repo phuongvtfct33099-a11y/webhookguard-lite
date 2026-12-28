@@ -7,4 +7,4 @@
 - [ ] LiteLLM: budget_duration resets spend; for lifetime fund + daily cap keep it null and sync max_budget from total_spend.
 - [ ] Never log secrets, stack traces, or raw sensitive payloads to responses.
 - [ ] Test: valid, forged, duplicate, pending, proxy-down-then-retry, day rollover.
-Full kit ($19): https://phuongvtfct33099-a11y.github.io/webhookguard/
+Full kit ($2 launch): https://phuongvtfct33099-a11y.github.io/webhookguard/
