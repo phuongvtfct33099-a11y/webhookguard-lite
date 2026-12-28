@@ -20,7 +20,7 @@ accepting USDC payments without double-crediting anyone.
    `total_spend` from `/key/info`, and sync
    `max_budget = spend + min(remaining_fund, daily_cap − spent_today)`.
 
-## Full kit ($19)
+## Full kit ($2 launch)
 Billing worker (SQLite ledger, budget sync, Telegram alerts), fund-aware
 orchestrator that pauses when money runs out, 10 automated tests, signed-webhook
 simulator, Docker deploy pack:
